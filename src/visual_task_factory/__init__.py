@@ -1,5 +1,6 @@
-"""Visual Task Factory package (Person A: seeded data, questions, gold answers)."""
+"""Visual Task Factory package (Person A: data/questions; Person B: chart rendering)."""
 
+from .renderer import render_chart, render_task_chart
 from .task_generator import (
     EQUAL_COMPARISON_ANSWER,
     MAX_CATEGORIES,
@@ -23,5 +24,7 @@ __all__ = [
     "create_tasks_for_seed",
     "generate_chart_data",
     "generate_question",
+    "render_chart",
+    "render_task_chart",
     "validate_chart_data",
 ]
