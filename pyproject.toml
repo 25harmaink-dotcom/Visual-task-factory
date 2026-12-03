@@ -1,0 +1,9 @@
+[project]
+name = "visual-task-factory"
+version = "0.1.0"
+description = "Synthetic chart task generation for Visual Task Factory (v1)."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
